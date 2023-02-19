@@ -34,4 +34,4 @@ The feature that I am interested in building is the **list feature**. If I can u
 &nbsp;
 
 My concept for a matching-app is the idea of "**This or that**" mixed into the profile matchingrate, the concept is that the user will be shown 2 different foods to choose from, everyone with the **same choices** will be in front of the queue to be shown to each other with a "100%" match rate, the rest comes after until there are no more users to be shown. It is basically a dynamic matching system by input from the users choices.
-![Photo of this or that idea](https://www.google.com/url?sa=i&url=https%3A%2F%2Fhobbylark.com%2Fparty-games%2FFunny-This-or-That-Questions&psig=AOvVaw2eb3PPYOut5fqcAqdAdzFb&ust=1676908214119000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCOCtpof4of0CFQAAAAAdAAAAABAE)
+![Photo of this or that idea](https://images.saymedia-content.com/.image/t_share/MTc0MzgyNDAyNDMxODIxNDQ2/funny-this-or-that-questions.jpg)
