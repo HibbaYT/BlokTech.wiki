@@ -1,6 +1,6 @@
 ## Concept | 
 * [Idea & Concept](https://github.com/HibbaYT/BlokTech/wiki/Idea-&-Concept)
-* [Target Audience](https://github.com/cmda-bt/pt-course-21-22/wiki/audience)
+* [Target Audience](https://github.com/HibbaYT/BlokTech/wiki/Target-Audience)
 * [Job Stories](https://github.com/cmda-bt/pt-course-21-22/wiki/story)
 * [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
