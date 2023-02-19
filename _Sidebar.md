@@ -2,7 +2,7 @@
 * [Idea & Concept](https://github.com/HibbaYT/BlokTech/wiki/Idea-&-Concept)
 * [Target Audience](https://github.com/HibbaYT/BlokTech/wiki/Target-Audience)
 * [Job Stories](https://github.com/HibbaYT/BlokTech/wiki/Job-Stories)
-* [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
+* [Requirements](https://github.com/HibbaYT/BlokTech/wiki/Requirements)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
 * [Interface](https://github.com/cmda-bt/pt-course-21-22/wiki/interface)
 
