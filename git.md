@@ -34,7 +34,55 @@ GIT biedt veel functies aan die de alternatieven niet hebben, het heeft goede en
 ![GIT](https://user-images.githubusercontent.com/60386159/225597199-45b26af6-c1f0-455a-9e81-e3be06247d17.png)
 
 
-# 🦾 Gebruik
+# 🦾 CLI VS GUI
 
+GIT kan je vanuit meerdere manieren gebruiken, een CLI (command line interface) of een GUI (graphic user interface). Welke je gebruikt maakt niet super veel uit, maar je moet de logica wel begrijpen.
 
+Dit is hoe GIT Bash er uit ziet (CLI):
+![cli](https://user-images.githubusercontent.com/60386159/225628296-33cb3c19-94bd-4ba8-b8ed-04379605dfe7.png)
 
+Dit is hoe Github Desktop er uit ziet (GUI):
+![gui](https://user-images.githubusercontent.com/60386159/225629565-10827d6d-e6a2-4bd6-9409-9decca6f4dca.png)
+
+## Hoe heb ik het gebruikt?
+
+Ik wilde de logica goed begrijpen, dat is waarom ik voor de eerste 3 weken alleen de CLI heb gebruikt, omdat de GUI het te makkelijk lijkt te maken en het proces niet zo goed wordt begrepen door de GUI gebruikers.
+
+# Commando's
+
+Om iets te uploaden naar GIT:
+1. Voeg de bestanden toe aan GIT
+Dit kan worden gedaan met de volgende commando
+```
+git add .
+```
+**_NOTE_** De "." betekent alle files in de huidige directory, je kan ook enkele files toevoegen
+
+2. Committen
+```
+git commit -m "message"
+```
+Hiermee commit je de nieuwe toegevoegde bestanden/updates naar de staging
+
+3. Pushen
+Heb je in de staging gecheckt of alles prima is?
+Je kan dan de commit pushen naar GIT
+```
+git push
+```
+
+**_NOTE_** Handige andere commando's zijn
+```
+git status
+```
+Dit laat zien wat de status is van je nieuwe omgeving vergeleken met de oude push
+
+```
+git revert
+```
+Heb je toch iets verkeerds gedaan en wil je terug naar de backup? dan kan dat met dit commando.
+
+```
+git remote
+```
+Hiermee kan je de origin link veranderen
