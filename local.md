@@ -83,5 +83,7 @@ Ik raad iedereen dus minstens een 75% keyboard aan voor het programmeren.
 #### Bronnen
 
 [Bron: afbeelding VSC](https://code.visualstudio.com/)
+
 [Bron: afbeelding muis](https://www.pcgamesn.com/hyperx/pulsefire-haste-review-gaming-mouse)
+
 [Bron: afbeelding keyboard](https://www.techtesters.eu/ducky-one-2-mini-review/)
