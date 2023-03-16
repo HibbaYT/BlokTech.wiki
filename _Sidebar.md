@@ -10,7 +10,7 @@
 * [Version Control](https://github.com/HibbaYT/BlokTech/wiki/git)
 * [Local Dev Environment](https://github.com/HibbaYT/BlokTech/wiki/local)
 * [Linters and Standards](https://github.com/HibbaYT/BlokTech/wiki/linters)
-* [Deployment](https://github.com/cmda-bt/pt-course-21-22/wiki/deployment)
+* [Deployment](https://github.com/HibbaYT/BlokTech/wiki/deployment)
 
 ## Server-side | 
 * [Templating engine](https://github.com/cmda-bt/pt-course-21-22/wiki/templating)
