@@ -7,7 +7,7 @@
 * [Interface](https://github.com/HibbaYT/BlokTech/wiki/interface)
 
 ## Configuration | 
-* [Version Control](https://github.com/cmda-bt/pt-course-21-22/wiki/git)
+* [Version Control](https://github.com/HibbaYT/BlokTech/wiki/git)
 * [Local Dev Environment](https://github.com/cmda-bt/pt-course-21-22/wiki/local)
 * [Linters and Standards](https://github.com/cmda-bt/pt-course-21-22/wiki/linters)
 * [Deployment](https://github.com/cmda-bt/pt-course-21-22/wiki/deployment)
