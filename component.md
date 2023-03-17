@@ -1,5 +1,23 @@
 # Client-side Component
 
+## Wat is een Client-side Component?
+
+Een Client-side component is zoals de naam zegt een component op de client zijn kant. Dat betekent dus dat het lokaal bij de gebruiker is, maar waarom zouden we dit gebruiken?
+
+Client-side componenten hebben hun voor en nadelen, er zijn goede en slechte use cases hier voor.
+Web-API's zijn zo ver ik kan vinden allemaal client-sided.
+
+Goede use cases:
+- Animatie afspelen
+- Locatie vragen
+- Microfoon horen
+- Camera zien
+- EventListeners
+
+Slechte use cases:
+- Alle data inladen van de server en op de component laten filteren, zo ben je heel wat tijd kwijt en neemt het meer performance van de gebruiker zijn kant.
+- Wachtwoorden en of prive data uploaden
+
 ## JavaScript
 
 We geven de gebruiker een verbeterde gebruikers ervaring door hem/haar te waarschuwen dat je een chat opent en wilt bevestigen dat de ander het kan zien.
