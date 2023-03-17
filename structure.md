@@ -58,5 +58,15 @@ Dezelfde logica geld voor de liked profielen pagina.
 
 ![image](https://user-images.githubusercontent.com/60386159/225798194-9a953119-6352-4009-b56d-268a95adb52c.png)
 
+## 404 Error
+
+![image](https://user-images.githubusercontent.com/60386159/225798891-ee64e52e-7d9b-4ff7-a375-c18a72169bbd.png)
+
+Voor de 404 routing heb ik niet een catch feature gemaakt om te kijken of de link bestaat, dit werd er in de les gedaan.
+Ik heb de status van de connectie gebruikt om de 404.ejs te renderen. Zo is dit een stuk sneller en korter geschreven.
+
+
+
+
 
 
