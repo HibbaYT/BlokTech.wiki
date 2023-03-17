@@ -14,7 +14,7 @@
 
 ## Server-side | 
 * [Templating engine](https://github.com/HibbaYT/BlokTech/wiki/templating)
-* [Application structure](https://github.com/cmda-bt/pt-course-21-22/wiki/structure)
+* [Application structure](https://github.com/HibbaYT/BlokTech/wiki/structure)
 * [Database structure](https://github.com/cmda-bt/pt-course-21-22/wiki/database)
 
 ## Client-side | 
