@@ -23,6 +23,6 @@
 * [Client-side Component](https://github.com/HibbaYT/BlokTech/wiki/component)
 
 ## Meta | 
-* [Feedback](https://github.com/cmda-bt/pt-course-21-22/wiki/feedback)
+* [Feedback](https://github.com/HibbaYT/BlokTech/wiki/feedback)
 * [Process](https://github.com/cmda-bt/pt-course-21-22/wiki/process)
 * [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
