@@ -25,4 +25,4 @@
 ## Meta | 
 * [Feedback](https://github.com/HibbaYT/BlokTech/wiki/feedback)
 * [Process](https://github.com/HibbaYT/BlokTech/wiki/process)
-* [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
+* [Resources](https://github.com/HibbaYT/BlokTech/wiki/Resources)
