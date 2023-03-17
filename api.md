@@ -37,9 +37,31 @@ Deze genereert elke keer van de API EndPoint: /api/pickup, een leuke pickup line
 ![image](https://user-images.githubusercontent.com/60386159/225814747-cda73415-33e3-49fc-bd42-541ed3a47ec4.png)
 
 Je kan ook je eigen API maken, tegenwoordig is er een groot te kort aan API ontwikkelaars :).
-Dit heb ik gedaan om mijn data uit mijn database te updaten. Je kan meer hierover lezen
+Dit heb ik gedaan om mijn data uit mijn database te updaten. Je kan meer [hierover](https://github.com/HibbaYT/BlokTech/wiki/structure) lezen. Ik leg daar uit hoe ik de data update op de database doormiddel van de link een API endpoint te maken.
+
+Een andere voorbeeld is een crypto site, stel je voor je moet een exchange bouwen, dan ga je niet elke crypto die je aanbied elke seconde handmatig de prijs updaten. Er zijn API's hiervoor, denk maar eens aan [CoinMarketCap API](https://coinmarketcap.com/api/). Zo kan jij filteren op de crypto's die je wel en niet wilt weergeven, en welke data hiervan.
+
+![image](https://user-images.githubusercontent.com/60386159/225815547-40d44b4f-7e83-4510-85df-953a4942b63c.png)
 
 
 ## Secure context
+Security first. Niet elke API kan zomaar gebruikt worden, stel je voor je bezoekt een sketchy **http** website en die gebruikt ineens je camera en microfoon om van alles mee te doen. Hiervoor is er beveiliging toegevoegd, namelijk Secure Context:
+
+![image](https://user-images.githubusercontent.com/60386159/225815891-e0df4bd7-4089-4698-9e78-f03f6e4b7592.png)
+
+Als een API Secure context bevat, betekent het dat de website secure moet zijn met een `SSL` certificaat. Oftewel een **https** link. Daarmee bevestigen ze dat de verbinding beveiligd is en ze met de voorwaarden van het secure internet eens zijn.
 
 ## Browser compatibility
+Het klinkt bijna te goed om waar te zijn, maar naast dat de link vaak https moet zijn, moet de browser ook nog eens compatible zijn voor de API, met data api's heb je hier geen probleem mee, maar met Web API's wel.
+
+Hier is een voorbeeld van een Web API compatibility lijst voor browsers:
+
+![image](https://user-images.githubusercontent.com/60386159/225816498-93216e93-52d0-4e4b-b1cb-dac2e28b549e.png)
+
+## Welke API's wilde ik gaan gebruiken?
+
+Na wat goed rondkijken op de [developer.mozilla.org](https://developer.mozilla.org/en-US/) site ben ik een aantal API's tegengekomen zoals Web Notifications API, echter later kwam ik er achter dat deze alleen met secure context gebruikt kon worden. Hetzelfde geldde voor [GeoLocation API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API) waarmee ik in de chat het uurverschil wilde uitrekenen, maar ik steeds een `403 forbidden gateway` error kreeg, omdat mijn lokale webserver niet secure is.
+
+Hetzelfde ging direct ook voor [CookieStore API](https://developer.mozilla.org/en-US/docs/Web/API/CookieStore), waar ik de gebruiker zijn chats wilde opslaan, maar ik geen toegang tot kreeg.
+
+Uiteindelijk heb ik de [Window API](https://developer.mozilla.org/en-US/docs/Web/API/Window/alert) gebruikt en een API voor mijn database
